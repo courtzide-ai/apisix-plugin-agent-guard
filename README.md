@@ -2,7 +2,7 @@
 
 Agent Control Room enforcement point for [Apache APISIX](https://apisix.apache.org). The plugin asks Agent Control Room before APISIX forwards an agent's request — or, when the request already carries a grant, checks it offline against the published Ed25519 key set. APISIX routes, Agent Control Room decides, and your upstream service does the work.
 
-It behaves exactly like its sibling [kong-plugin-agent-guard](https://github.com/complyee/kong-plugin-agent-guard); only the APISIX plugin shell differs.
+It behaves exactly like its sibling [kong-plugin-agent-guard](https://github.com/courtzide-ai/kong-plugin-agent-guard); only the APISIX plugin shell differs.
 
 - Full integration guide: https://agent-cr.com/plugins#apache-apisix
 - API reference: https://agent-cr.com/api

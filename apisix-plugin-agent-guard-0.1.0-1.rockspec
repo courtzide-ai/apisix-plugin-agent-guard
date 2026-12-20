@@ -2,7 +2,7 @@ package = "apisix-plugin-agent-guard"
 version = "0.1.0-1"
 
 source = {
-  url = "git+https://github.com/complyee/apisix-plugin-agent-guard",
+  url = "git+https://github.com/courtzide-ai/apisix-plugin-agent-guard",
   tag = "v0.1.0",
 }
 
