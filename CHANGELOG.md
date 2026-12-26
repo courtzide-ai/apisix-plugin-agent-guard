@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased — 0.1.0 correction
+## 0.1.1 — 2026-12-26
+
+- Update the LuaRocks manifest to `0.1.1-1` with source tag `v0.1.1`, retaining the `courtzide-ai` repository.
 
 - Resolve environment and APISIX secret-manager API key references explicitly for decisions, verification-key fetches and outcome reports, including standalone YAML mode.
 - Fail closed without HTTP when a key cannot be resolved; never transmit the literal reference or expose provider errors.
